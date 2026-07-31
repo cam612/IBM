@@ -1,7 +1,7 @@
 # IBM — Site de sensibilisation aux stages pour collégiens
 
 > **Projet développé dans le cadre du cursus d'informatique de l'IUT de Grenoble**  
-> **Démo en direct :**  <!-- Ajoute ton lien ici si tu en as un -->
+> **Démo en direct :** https://cam612.github.io/IBM/Accueil.html
 
 ---
 
